@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ForgeModCompiler</string>
+    <string name="version_label">Versi Minecraft</string>
+    <string name="target_label">Target Build</string>
+    <string name="source_label">Path source mod (opsional)</string>
+    <string name="build_button">Mulai Build</string>
+    <string name="status_idle">Siap</string>
+    <string name="msg_instruction">Pilih versi, target, dan source path lalu tekan Build.</string>
+</resources>
