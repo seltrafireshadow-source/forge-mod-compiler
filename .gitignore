@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+run/
+out/
+dist/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+eclipse/
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# File sementara dari skrip siapkan-mod
+__MACOSX/
+*.tmp

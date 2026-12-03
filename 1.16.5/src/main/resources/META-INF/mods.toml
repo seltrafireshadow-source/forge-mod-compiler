@@ -1,0 +1,18 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="modid"
+version="${fileVersion}"
+displayName="Mod Contoh"
+description='''
+Contoh mod Forge 1.16.5. Ganti isinya dengan mod kamu.
+'''
+
+[[dependencies.modid]]
+modId="forge"
+mandatory=true
+versionRange="[36,)"
+ordering="NONE"
+side="BOTH"

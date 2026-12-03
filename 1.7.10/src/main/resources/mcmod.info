@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "modid",
+    "name": "Mod Contoh",
+    "description": "Contoh mod Forge 1.7.10. Ganti isinya dengan mod kamu.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["Nama Kamu"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
